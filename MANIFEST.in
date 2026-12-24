@@ -14,4 +14,5 @@ exclude codacy-coverage
 exclude codecov*
 exclude coverage.xml
 exclude junit.xml
+exclude uv.lock
 global-exclude __pycache__/*
