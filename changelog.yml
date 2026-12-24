@@ -249,3 +249,8 @@ changelog:
       - fix: Fix incorrect default :class:`~aiohttp.ClientTimeout` value.
       - fix: Use ``datetime.now(UTC)`` instead of ``datetime.today()`` when constructing ``Forecast#datetime``.
       - fix: Bump and improve unit tests and typings.
+  - version: 2.3.0
+    release-date: 24 December 2026
+    changes:
+      - rem: Drop support for Python 3.10.
+      - fix: Bump dependencies.
