@@ -1,4 +1,4 @@
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: 2021-2026 null8626
+# SPDX-FileCopyrightText: 2021-2027 null8626
 
-VERSION = '2.2.8'
+VERSION = '2.3.0'

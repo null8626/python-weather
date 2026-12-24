@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: 2021-2026 null8626
+# SPDX-FileCopyrightText: 2021-2027 null8626
 
 from .client import Client
 from .constants import IMPERIAL, METRIC, _Unit
@@ -14,7 +14,7 @@ __credits__ = (__author__,)
 __maintainer__ = __author__
 __status__ = 'Production'
 __license__ = 'MIT'
-__copyright__ = 'Copyright (c) 2021-2026 null8626'
+__copyright__ = 'Copyright (c) 2021-2027 null8626'
 __version__ = VERSION
 __all__ = (
   'IMPERIAL',

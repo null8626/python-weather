@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: 2021-2026 null8626
+# SPDX-FileCopyrightText: 2021-2027 null8626
 
 from datetime import UTC, date, datetime, time
 from typing import TYPE_CHECKING
