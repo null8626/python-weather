@@ -3,6 +3,7 @@ prune .ruff_cache
 prune .github
 prune tests
 prune docs
+exclude .editorconfig
 exclude .gitattributes
 exclude .gitignore
 exclude .readthedocs.yml
