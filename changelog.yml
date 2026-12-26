@@ -250,7 +250,7 @@ changelog:
       - fix: Use ``datetime.now(UTC)`` instead of ``datetime.today()`` when constructing ``Forecast#datetime``.
       - fix: Bump and improve unit tests and typings.
   - version: 2.3.0
-    release-date: 25 December 2026
+    release-date: 26 December 2026
     changes:
       - rem: Drop support for Python 3.10.
       - fix: Bump dependencies.
